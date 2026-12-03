@@ -1,0 +1,1406 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Electron" type="device">
+  <diagram id="SmartBook_–_Package_Diagram_(MVC)" name="SmartBook – Package Diagram (MVC)">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SmartBookP-1" value="SmartBook – Package Diagram (MVC)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookP-2" value="SmartBook system" style="rounded=1;dashed=1;fillColor=none;html=1;verticalAlign=top;align=left;spacingLeft=10;fontFamily=Arial;fontSize=14;fontStyle=1;arcSize=3;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="690" height="660" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookP-3" value="External systems" style="rounded=1;dashed=1;fillColor=none;html=1;verticalAlign=top;align=left;spacingLeft=10;fontFamily=Arial;fontSize=14;fontStyle=1;arcSize=3;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="770" y="70" width="300" height="660" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookP-4" value="&lt;b&gt;View&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Boundary classes V_* (13)&lt;br&gt;React pages for Customer, Host / Receptionist,&lt;br&gt;Transport Partner, Admin&lt;br&gt;+ V_NotificationService (email / SMS)&lt;/font&gt;" style="shape=folder;tabWidth=70;tabHeight=18;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=2;fontFamily=Arial;fontSize=14;verticalAlign=top;spacingTop=20;" vertex="1" parent="1">
+          <mxGeometry x="160" y="120" width="400" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookP-5" value="&lt;b&gt;Controller&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Control classes C_* (8)&lt;br&gt;FastAPI REST controllers, RBAC on every request,&lt;br&gt;business rules, C_HoldTimer&lt;/font&gt;" style="shape=folder;tabWidth=70;tabHeight=18;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontFamily=Arial;fontSize=14;verticalAlign=top;spacingTop=20;" vertex="1" parent="1">
+          <mxGeometry x="160" y="340" width="400" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookP-6" value="&lt;b&gt;Model&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Entity classes M_* (17)&lt;br&gt;Persisted in PostgreSQL;&lt;br&gt;hold TTL keys kept in Redis&lt;/font&gt;" style="shape=folder;tabWidth=70;tabHeight=18;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=2;fontFamily=Arial;fontSize=14;verticalAlign=top;spacingTop=20;" vertex="1" parent="1">
+          <mxGeometry x="160" y="560" width="400" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookP-7" value="«external»&lt;br&gt;&lt;b&gt;VNPay Gateway&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;sandbox payment, refund,&lt;br&gt;transaction list&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="805" y="360" width="220" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookP-8" value="«external»&lt;br&gt;&lt;b&gt;Email / SMS&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Gmail SMTP,&lt;br&gt;simulated SMS&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="805" y="140" width="220" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookP-9" value="" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=11;" edge="1" parent="1" source="SmartBookP-4" target="SmartBookP-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookP-10" value="" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=11;" edge="1" parent="1" source="SmartBookP-5" target="SmartBookP-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookP-11" value="" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=11;" edge="1" parent="1" source="SmartBookP-5" target="SmartBookP-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookP-12" value="" style="endArrow=open;dashed=1;html=1;endSize=10;fontFamily=Arial;fontSize=11;" edge="1" parent="1" source="SmartBookP-4" target="SmartBookP-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="SmartBook_–_Model_Package_(M_)_–_overview" name="SmartBook – Model Package (M_) – overview">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="840" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SmartBookM-1" value="SmartBook – Model Package (M_) – overview" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="15" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-2" value="M_RoomInventory" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="110" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-3" value="M_RoomType" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="110" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-4" value="M_Property" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="110" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-5" value="M_Account" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="770" y="110" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-6" value="M_Waitlist" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="261" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-7" value="M_Hold" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="261" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-8" value="M_Booking" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="261" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-9" value="M_Payout" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="261" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-10" value="M_Refund" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="412" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-11" value="M_Payment" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="412" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-12" value="M_BookingItem" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="412" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-13" value="M_Incident" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="770" y="412" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-14" value="M_RouteFare" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="563" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-15" value="M_Trip" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="563" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-16" value="M_Partner" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="770" y="563" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-17" value="M_Vehicle" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="563" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-18" value="M_Driver" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;fontFamily=Arial;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="770" y="714" width="150" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-19" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="488" y="122" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-20" value="1..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="450" y="122" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-21" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=diamondThin;startFill=1;startSize=16;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-4" target="SmartBookM-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-22" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="248" y="122" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-23" value="*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="122" width="14" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-24" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=diamondThin;startFill=1;startSize=16;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-3" target="SmartBookM-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-25" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="732" y="122" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-26" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="690" y="122" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-27" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-5" target="SmartBookM-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-28" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="369" y="171" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-29" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="369" y="238" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-30" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-3" target="SmartBookM-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-31" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="312" y="171" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-32" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="129" y="238" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-33" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.120;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-3" target="SmartBookM-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="308" y="214" />
+              <mxPoint x="125" y="214" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-34" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="504" y="273" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-35" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="450" y="273" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-36" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-8" target="SmartBookM-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-37" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="609" y="171" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-38" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="609" y="238" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-39" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-4" target="SmartBookM-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-40" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="819" y="171" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-41" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="690" y="252" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-42" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.300;exitY=1.000;exitDx=0;exitDy=0;entryX=1.000;entryY=0.120;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-5" target="SmartBookM-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="815" y="268" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-43" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="609" y="338" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-44" value="1..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="609" y="389" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-45" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=diamondThin;startFill=1;startSize=16;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-8" target="SmartBookM-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-46" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="504" y="293" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-47" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="450" y="404" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-48" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.000;exitY=0.850;exitDx=0;exitDy=0;entryX=1.000;entryY=0.150;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-8" target="SmartBookM-11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="485" y="309" />
+              <mxPoint x="485" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-49" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="264" y="424" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-50" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="210" y="424" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-51" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-11" target="SmartBookM-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-52" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="690" y="293" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-53" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="849" y="389" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-54" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=1.000;exitY=0.850;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-8" target="SmartBookM-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="845" y="309" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-55" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="609" y="473" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-56" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="609" y="540" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-57" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-12" target="SmartBookM-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-58" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="556" y="473" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-59" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="422" y="540" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-60" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.150;exitY=1.000;exitDx=0;exitDy=0;entryX=0.850;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-12" target="SmartBookM-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="552" y="516" />
+              <mxPoint x="418" y="516" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-61" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="662" y="540" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-62" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="796" y="473" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-63" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.850;exitY=0.000;exitDx=0;exitDy=0;entryX=0.150;entryY=1.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-15" target="SmartBookM-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="658" y="516" />
+              <mxPoint x="792" y="516" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-64" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="744" y="575" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-65" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="690" y="575" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-66" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-16" target="SmartBookM-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-67" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="819" y="624" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-68" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="369" y="624" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-69" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.300;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-16" target="SmartBookM-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="815" y="649" />
+              <mxPoint x="365" y="649" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-70" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="946" y="583" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-71" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="972" y="583" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-72" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=diamondThin;startFill=0;startSize=16;exitX=1.000;exitY=0.650;exitDx=0;exitDy=0;entryX=0.000;entryY=0.650;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-16" target="SmartBookM-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-73" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="849" y="640" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-74" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="849" y="691" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-75" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=diamondThin;startFill=0;startSize=16;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-16" target="SmartBookM-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-76" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="646" y="624" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-77" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1089" y="624" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-78" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.750;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-15" target="SmartBookM-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="642" y="800" />
+              <mxPoint x="1085" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-79" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="586" y="624" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-80" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="730" y="726" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-81" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.350;exitY=1.000;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-15" target="SmartBookM-18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="582" y="742" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-82" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="930" y="142" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-83" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="879" y="540" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-84" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=1.000;exitY=0.850;exitDx=0;exitDy=0;entryX=0.700;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-5" target="SmartBookM-16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1200" y="158" />
+              <mxPoint x="1200" y="516" />
+              <mxPoint x="875" y="516" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-85" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="646" y="87" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-86" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1089" y="238" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-87" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.750;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-4" target="SmartBookM-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="642" y="70" />
+              <mxPoint x="1085" y="70" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-88" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="930" y="553" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-89" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="972" y="293" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-90" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=1.000;exitY=0.100;exitDx=0;exitDy=0;entryX=0.000;entryY=0.850;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-16" target="SmartBookM-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="965" y="569" />
+              <mxPoint x="965" y="309" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      <mxCell id="SmartBookM-91" value="0..*" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;"><mxGeometry x="500" y="456" width="30" height="16" as="geometry" /></mxCell><mxCell id="SmartBookM-92" value="0..1" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;"><mxGeometry x="464" y="170" width="30" height="16" as="geometry" /></mxCell><mxCell id="SmartBookM-93" value="" edge="1" parent="1" source="SmartBookM-12" target="SmartBookM-3" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="460" y="454" /><mxPoint x="460" y="155" /></Array></mxGeometry></mxCell><mxCell id="SmartBookM-94" value="0..*" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;"><mxGeometry x="908" y="392" width="30" height="16" as="geometry" /></mxCell><mxCell id="SmartBookM-95" value="0..1" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;"><mxGeometry x="908" y="168" width="30" height="16" as="geometry" /></mxCell><mxCell id="SmartBookM-96" value="" edge="1" parent="1" source="SmartBookM-13" target="SmartBookM-5" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.9;exitY=0;exitDx=0;exitDy=0;entryX=0.9;entryY=1;entryDx=0;entryDy=0;"><mxGeometry relative="1" as="geometry" /></mxCell></root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="SmartBook_–_Model_Package_(M_)_–_full" name="SmartBook – Model Package (M_) – full">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1921" pageHeight="2320" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SmartBookM-1" value="SmartBook – Model Package (M_) – full" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="15" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-2" value="M_RoomInventory" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="60" y="110" width="259" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-3" value="- room_type_id: String&lt;br&gt;- date: Date&lt;br&gt;- total_qty: Integer&lt;br&gt;- reserved_qty: Integer&lt;br&gt;- blocked_qty: Integer&lt;br&gt;- allotment_qty: Integer" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-2">
+          <mxGeometry x="0" y="30" width="259" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-4" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-2">
+          <mxGeometry x="0" y="146" width="259" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-5" value="+ findAvailable(criteria)&lt;br&gt;+ suggestAlternatives(criteria)&lt;br&gt;+ suggestAlternatives(rooms, dates)&lt;br&gt;+ getBookedAndBlocked(dates)&lt;br&gt;+ findFreeRoom(roomType, dates)&lt;br&gt;+ getReservedCounts(roomTypes)&lt;br&gt;+ block(rooms, dates)&lt;br&gt;+ reserveAll(rooms, dates)&lt;br&gt;+ findComparable(area, dates, roomClass)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-2">
+          <mxGeometry x="0" y="154" width="259" height="166" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-6" value="M_RoomType" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="488" y="110" width="170" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-7" value="- room_type_id: String&lt;br&gt;- property_id: String&lt;br&gt;- name: String&lt;br&gt;- room_class: String&lt;br&gt;- capacity: Integer&lt;br&gt;- quantity: Integer&lt;br&gt;- base_price: Decimal&lt;br&gt;- seasonal_prices: List" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-6">
+          <mxGeometry x="0" y="30" width="170" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-8" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-6">
+          <mxGeometry x="0" y="182" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-9" value="+ save(changes)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-6">
+          <mxGeometry x="0" y="190" width="170" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-10" value="M_Property" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="855" y="110" width="198" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-11" value="- property_id: String&lt;br&gt;- name: String&lt;br&gt;- address: String&lt;br&gt;- area: String&lt;br&gt;- status: PropertyStatus&lt;br&gt;- double_booking_count: Integer" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-10">
+          <mxGeometry x="0" y="30" width="198" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-12" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-10">
+          <mxGeometry x="0" y="146" width="198" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-13" value="+ getById(propertyId)&lt;br&gt;+ update(data)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-10">
+          <mxGeometry x="0" y="154" width="198" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-14" value="M_Account" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1252" y="110" width="170" height="284" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-15" value="- account_id: String&lt;br&gt;- full_name: String&lt;br&gt;- email: String&lt;br&gt;- phone: String&lt;br&gt;- password_hash: String&lt;br&gt;- role: Role&lt;br&gt;- status: AccountStatus&lt;br&gt;- property_id: String [0..1]&lt;br&gt;- partner_id: String [0..1]&lt;br&gt;- save_guest_info: Boolean" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-14">
+          <mxGeometry x="0" y="30" width="170" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-16" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-14">
+          <mxGeometry x="0" y="218" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-17" value="+ findByEmail(email)&lt;br&gt;+ existsByEmail(email)&lt;br&gt;+ create(info, role)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-14">
+          <mxGeometry x="0" y="226" width="170" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-18" value="M_Waitlist" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="104" y="520" width="170" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-19" value="- waitlist_id: String&lt;br&gt;- room_type_id: String&lt;br&gt;- check_in: Date&lt;br&gt;- check_out: Date&lt;br&gt;- guest_name: String&lt;br&gt;- guest_phone: String&lt;br&gt;- position: Integer&lt;br&gt;- status: WaitlistStatus" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-18">
+          <mxGeometry x="0" y="30" width="170" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-20" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-18">
+          <mxGeometry x="0" y="182" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-21" value="+ add(guest)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-18">
+          <mxGeometry x="0" y="190" width="170" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-22" value="M_Hold" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="459" y="520" width="227" height="374" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-23" value="- hold_id: String&lt;br&gt;- booking_id: String [0..1]&lt;br&gt;- room_type_id: String&lt;br&gt;- quantity: Integer&lt;br&gt;- check_in: Date&lt;br&gt;- check_out: Date&lt;br&gt;- expires_at: DateTime&lt;br&gt;- payment_session_open: Boolean&lt;br&gt;- status: HoldStatus" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-22">
+          <mxGeometry x="0" y="30" width="227" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-24" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-22">
+          <mxGeometry x="0" y="200" width="227" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-25" value="+ holdAll(roomNights, ttl)&lt;br&gt;+ checkActive(bookingId)&lt;br&gt;+ extendTo(expiry)&lt;br&gt;+ release(bookingId)&lt;br&gt;+ releaseAll(bookingId)&lt;br&gt;+ getActiveHolds(dates)&lt;br&gt;+ findBlockingHold(roomType, dates)&lt;br&gt;+ releaseIfNoSession(holdId)&lt;br&gt;+ findActive(rooms, dates)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-22">
+          <mxGeometry x="0" y="208" width="227" height="166" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-26" value="M_Booking" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="826" y="520" width="256" height="536" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-27" value="- booking_id: String&lt;br&gt;- customer_id: String [0..1]&lt;br&gt;- property_id: String [0..1]&lt;br&gt;- channel: Channel&lt;br&gt;- status: BookingStatus&lt;br&gt;- total_price: Decimal&lt;br&gt;- locked_price: Decimal&lt;br&gt;- expires_at: DateTime&lt;br&gt;- guest_info: Object&lt;br&gt;- created_at: DateTime" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-26">
+          <mxGeometry x="0" y="30" width="256" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-28" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-26">
+          <mxGeometry x="0" y="218" width="256" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-29" value="+ create(rooms, holdId, lockedPrice)&lt;br&gt;+ create(walkIn)&lt;br&gt;+ create(phoneBooking)&lt;br&gt;+ createTransferOnly(ride, priceSnapshot)&lt;br&gt;+ addItem(ride, priceSnapshot)&lt;br&gt;+ lockPrice()&lt;br&gt;+ lockAndGet(bookingId)&lt;br&gt;+ confirm()&lt;br&gt;+ markExpired()&lt;br&gt;+ markUnfulfillable()&lt;br&gt;+ getWithPolicy(bookingId)&lt;br&gt;+ cancelItemsAndReleaseRooms()&lt;br&gt;+ cancelRoomItems()&lt;br&gt;+ moveTo(newRoom)&lt;br&gt;+ findConfirmed(rooms, dates)&lt;br&gt;+ aggregateForProperty(period)&lt;br&gt;+ aggregatePlatform(period)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-26">
+          <mxGeometry x="0" y="226" width="256" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-30" value="M_Payout" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1591" y="520" width="240" height="338" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-31" value="- payout_id: String&lt;br&gt;- batch_id: String&lt;br&gt;- cycle: String&lt;br&gt;- payee_type: PROPERTY | PARTNER&lt;br&gt;- property_id: String [0..1]&lt;br&gt;- partner_id: String [0..1]&lt;br&gt;- gross_amount: Decimal&lt;br&gt;- commission: Decimal&lt;br&gt;- penalty: Decimal&lt;br&gt;- net_amount: Decimal&lt;br&gt;- status: PayoutStatus&lt;br&gt;- transfer_ref: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-30">
+          <mxGeometry x="0" y="30" width="240" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-32" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-30">
+          <mxGeometry x="0" y="254" width="240" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-33" value="+ createDraft(lines)&lt;br&gt;+ lockAndCheck(batchId)&lt;br&gt;+ markPaid(references)&lt;br&gt;+ flagForReview(changedLines)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-30">
+          <mxGeometry x="0" y="262" width="240" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-34" value="M_Refund" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="104" y="1146" width="170" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-35" value="- refund_id: String&lt;br&gt;- payment_id: String&lt;br&gt;- amount: Decimal&lt;br&gt;- reason: String&lt;br&gt;- status: RefundStatus&lt;br&gt;- provider_ref: String&lt;br&gt;- created_at: DateTime" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-34">
+          <mxGeometry x="0" y="30" width="170" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-36" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-34">
+          <mxGeometry x="0" y="164" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-37" value="+ create(amount, status)&lt;br&gt;+ recordNotRequired()&lt;br&gt;+ updateStatus(result)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-34">
+          <mxGeometry x="0" y="172" width="170" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-38" value="M_Payment" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="482" y="1146" width="182" height="302" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-39" value="- payment_id: String&lt;br&gt;- booking_id: String&lt;br&gt;- provider_txn_id: String&lt;br&gt;- txn_ref: String&lt;br&gt;- amount: Decimal&lt;br&gt;- status: PaymentStatus&lt;br&gt;- reconciled: Boolean&lt;br&gt;- paid_at: DateTime" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-38">
+          <mxGeometry x="0" y="30" width="182" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-40" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-38">
+          <mxGeometry x="0" y="182" width="182" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-41" value="+ recordOnce(providerTxnId)&lt;br&gt;+ markSuccess()&lt;br&gt;+ markFailed()&lt;br&gt;+ getLocalRecords(cycle)&lt;br&gt;+ markReconciled()&lt;br&gt;+ flagDiscrepancy()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-38">
+          <mxGeometry x="0" y="190" width="182" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-42" value="M_BookingItem" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="861" y="1146" width="187" height="284" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-43" value="- item_id: String&lt;br&gt;- booking_id: String&lt;br&gt;- item_type: ROOM | RIDE&lt;br&gt;- room_type_id: String [0..1]&lt;br&gt;- check_in: Date [0..1]&lt;br&gt;- check_out: Date [0..1]&lt;br&gt;- route_fare_id: String [0..1]&lt;br&gt;- pickup_time: DateTime [0..1]&lt;br&gt;- passengers: Integer&lt;br&gt;- luggage: Integer&lt;br&gt;- unit_price: Decimal&lt;br&gt;- status: ItemStatus" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-42">
+          <mxGeometry x="0" y="30" width="187" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-44" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-42">
+          <mxGeometry x="0" y="254" width="187" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-45" value="+ updateStatus(status)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-42">
+          <mxGeometry x="0" y="262" width="187" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-46" value="M_Incident" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1192" y="1146" width="289" height="464" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-47" value="- incident_id: String&lt;br&gt;- kind: TRANSPORT | DOUBLE_BOOKED&lt;br&gt;- type: IncidentType&lt;br&gt;- booking_id: String [0..1]&lt;br&gt;- trip_id: String [0..1]&lt;br&gt;- reported_by: String&lt;br&gt;- status: IncidentStatus&lt;br&gt;- resolution: String&lt;br&gt;- penalty: Decimal&lt;br&gt;- cost_bearer: FUND | PROPERTY | PARTNER&lt;br&gt;- created_at: DateTime" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-46">
+          <mxGeometry x="0" y="30" width="289" height="206" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-48" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-46">
+          <mxGeometry x="0" y="236" width="289" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-49" value="+ create(type, ride, pickupAndLandingTimes)&lt;br&gt;+ create(bookingId, property)&lt;br&gt;+ load(incidentId)&lt;br&gt;+ close(noRefund, reason)&lt;br&gt;+ linkReplacement(fundPaysDifference)&lt;br&gt;+ markCompleted(noRefund)&lt;br&gt;+ recordResolution(penalty)&lt;br&gt;+ recordAndCount(property)&lt;br&gt;+ chargeGuaranteeFundAndWarn()&lt;br&gt;+ chargeProperty()&lt;br&gt;+ countComplaints(partner, period)&lt;br&gt;+ countIncidents(period)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-46">
+          <mxGeometry x="0" y="244" width="289" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-50" value="M_RouteFare" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="429" y="1700" width="287" height="248" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-51" value="- route_fare_id: String&lt;br&gt;- partner_id: String&lt;br&gt;- origin: String&lt;br&gt;- destination: String&lt;br&gt;- vehicle_type: String&lt;br&gt;- capacity: Integer&lt;br&gt;- luggage_limit: Integer&lt;br&gt;- fixed_price: Decimal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-50">
+          <mxGeometry x="0" y="30" width="287" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-52" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-50">
+          <mxGeometry x="0" y="182" width="287" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-53" value="+ findVehicleTypes(route, passengers, luggage)&lt;br&gt;+ findDuplicate(route, vehicleType)&lt;br&gt;+ save(route, vehicleType, price)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-50">
+          <mxGeometry x="0" y="190" width="287" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-54" value="M_Trip" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="857" y="1700" width="194" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-55" value="- trip_id: String&lt;br&gt;- item_id: String&lt;br&gt;- partner_id: String&lt;br&gt;- vehicle_id: String [0..1]&lt;br&gt;- driver_id: String [0..1]&lt;br&gt;- pickup_time: DateTime&lt;br&gt;- landing_time: DateTime [0..1]&lt;br&gt;- response_deadline: DateTime&lt;br&gt;- status: TripStatus" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-54">
+          <mxGeometry x="0" y="30" width="194" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-56" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-54">
+          <mxGeometry x="0" y="200" width="194" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-57" value="+ create(responseDeadline)&lt;br&gt;+ markNoResponse()&lt;br&gt;+ markDeclined()&lt;br&gt;+ assign(vehicleId, driverId)&lt;br&gt;+ markUnassigned()&lt;br&gt;+ aggregateForPartner(period)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-54">
+          <mxGeometry x="0" y="208" width="194" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-58" value="M_Partner" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1213" y="1700" width="248" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-59" value="- partner_id: String&lt;br&gt;- name: String&lt;br&gt;- licence_no: String&lt;br&gt;- contract_no: String&lt;br&gt;- sla_response_minutes: Integer&lt;br&gt;- status: PartnerStatus&lt;br&gt;- violation_count: Integer" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-58">
+          <mxGeometry x="0" y="30" width="248" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-60" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-58">
+          <mxGeometry x="0" y="164" width="248" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-61" value="+ save(status)&lt;br&gt;+ setInactive(reason)&lt;br&gt;+ findReplacement(sameOrHigherClass)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-58">
+          <mxGeometry x="0" y="172" width="248" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-62" value="M_Vehicle" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1626" y="1700" width="170" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-63" value="- vehicle_id: String&lt;br&gt;- partner_id: String&lt;br&gt;- plate_number: String&lt;br&gt;- vehicle_type: String&lt;br&gt;- capacity: Integer" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-62">
+          <mxGeometry x="0" y="30" width="170" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-64" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-62">
+          <mxGeometry x="0" y="128" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-65" value="+ getById(vehicleId)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-62">
+          <mxGeometry x="0" y="136" width="170" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-66" value="M_Driver" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1252" y="2110" width="170" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-67" value="- driver_id: String&lt;br&gt;- partner_id: String&lt;br&gt;- name: String&lt;br&gt;- phone: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-66">
+          <mxGeometry x="0" y="30" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-68" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-66">
+          <mxGeometry x="0" y="110" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-69" value="+ getById(driverId)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-66">
+          <mxGeometry x="0" y="118" width="170" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-70" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="813" y="191" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-71" value="1..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="668" y="200" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-72" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=diamondThin;startFill=1;startSize=16;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-10" target="SmartBookM-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="757" y="207" />
+              <mxPoint x="757" y="216" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-73" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="445" y="200" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-74" value="*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="329" y="254" width="14" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-75" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=diamondThin;startFill=1;startSize=16;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-6" target="SmartBookM-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="403" y="216" />
+              <mxPoint x="403" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-76" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1214" y="236" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-77" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1063" y="191" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-78" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-14" target="SmartBookM-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1153" y="252" />
+              <mxPoint x="1153" y="207" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-79" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="577" y="327" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-80" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="577" y="497" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-81" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-6" target="SmartBookM-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-82" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="512" y="327" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-83" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="194" y="497" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-84" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.120;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-6" target="SmartBookM-18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="508" y="475" />
+              <mxPoint x="190" y="475" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-85" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="800" y="772" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-86" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="696" y="691" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-87" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-26" target="SmartBookM-22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="756" y="788" />
+              <mxPoint x="756" y="707" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-88" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="958" y="309" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-89" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="958" y="497" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-90" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-10" target="SmartBookM-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-91" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1307" y="399" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-92" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1092" y="568" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-93" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.300;exitY=1.000;exitDx=0;exitDy=0;entryX=1.000;entryY=0.120;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-14" target="SmartBookM-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1303" y="584" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-94" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="958" y="1077" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-95" value="1..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="958" y="1123" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-96" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=diamondThin;startFill=1;startSize=16;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-26" target="SmartBookM-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-97" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="800" y="960" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-98" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="673" y="1175" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-99" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.000;exitY=0.850;exitDx=0;exitDy=0;entryX=1.000;entryY=0.150;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-26" target="SmartBookM-38">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="745" y="976" />
+              <mxPoint x="745" y="1191" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-100" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="455" y="1281" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-101" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="284" y="1245" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-102" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-38" target="SmartBookM-34">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="378" y="1297" />
+              <mxPoint x="378" y="1261" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-103" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1092" y="960" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-104" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1341" y="1123" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-105" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=1.000;exitY=0.850;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-26" target="SmartBookM-46">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1337" y="976" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-106" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="958" y="1435" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-107" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="958" y="1677" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-108" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-42" target="SmartBookM-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-109" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="893" y="1435" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-110" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="677" y="1677" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-111" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.150;exitY=1.000;exitDx=0;exitDy=0;entryX=0.850;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-42" target="SmartBookM-50">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="889" y="1574" />
+              <mxPoint x="673" y="1574" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-112" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1017" y="1677" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-113" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1154" y="1548" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-114" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.800;exitY=0.000;exitDx=0;exitDy=0;entryX=0.000;entryY=0.900;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-54" target="SmartBookM-46">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1013" y="1564" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-115" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1186" y="1799" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-116" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1062" y="1844" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-117" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.000;exitY=0.500;exitDx=0;exitDy=0;entryX=1.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-58" target="SmartBookM-54">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1132" y="1815" />
+              <mxPoint x="1132" y="1860" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-118" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1291" y="1935" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-119" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="577" y="1953" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-120" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.300;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-58" target="SmartBookM-50">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1287" y="2050" />
+              <mxPoint x="573" y="2050" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-121" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1487" y="1834" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-122" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1588" y="1787" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-123" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=diamondThin;startFill=0;startSize=16;exitX=1.000;exitY=0.650;exitDx=0;exitDy=0;entryX=0.000;entryY=0.650;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-58" target="SmartBookM-62">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1544" y="1850" />
+              <mxPoint x="1544" y="1803" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-124" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1341" y="1951" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-125" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1341" y="2087" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-126" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=diamondThin;startFill=0;startSize=16;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-58" target="SmartBookM-66">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-127" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1007" y="2025" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-128" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1715" y="1863" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-129" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.750;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-54" target="SmartBookM-62">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1003" y="2280" />
+              <mxPoint x="1711" y="2280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-130" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="929" y="2025" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-131" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1212" y="2164" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-132" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.350;exitY=1.000;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-54" target="SmartBookM-66">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="925" y="2180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-133" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1432" y="335" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-134" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1453" y="1677" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-135" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=1.000;exitY=0.850;exitDx=0;exitDy=0;entryX=0.950;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-14" target="SmartBookM-58">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1871" y="351" />
+              <mxPoint x="1871" y="1655" />
+              <mxPoint x="1449" y="1655" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-136" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1008" y="87" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-137" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1715" y="497" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-138" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.750;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=0.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-10" target="SmartBookM-30">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1004" y="70" />
+              <mxPoint x="1711" y="70" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SmartBookM-139" value="0..1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1471" y="1707" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-140" value="0..*" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1553" y="776" width="28" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-141" value="" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=1.000;exitY=0.100;exitDx=0;exitDy=0;entryX=0.000;entryY=0.850;entryDx=0;entryDy=0;" edge="1" parent="1" source="SmartBookM-58" target="SmartBookM-30">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1526" y="1723" />
+              <mxPoint x="1526" y="792" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      <mxCell id="SmartBookM-142" value="0..*" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;"><mxGeometry x="830" y="1304" width="30" height="16" as="geometry" /></mxCell><mxCell id="SmartBookM-143" value="0..1" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;"><mxGeometry x="662" y="292" width="30" height="16" as="geometry" /></mxCell><mxCell id="SmartBookM-144" value="" edge="1" parent="1" source="SmartBookM-42" target="SmartBookM-6" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0;exitY=0.55;exitDx=0;exitDy=0;entryX=1;entryY=0.85;entryDx=0;entryDy=0;"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="800" y="1302" /><mxPoint x="800" y="290" /></Array></mxGeometry></mxCell><mxCell id="SmartBookM-145" value="0..*" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;"><mxGeometry x="1404" y="1124" width="30" height="16" as="geometry" /></mxCell><mxCell id="SmartBookM-146" value="0..1" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;"><mxGeometry x="1404" y="398" width="30" height="16" as="geometry" /></mxCell><mxCell id="SmartBookM-147" value="" edge="1" parent="1" source="SmartBookM-46" target="SmartBookM-14" style="endArrow=none;html=1;rounded=0;edgeStyle=none;startArrow=none;exitX=0.72;exitY=0;exitDx=0;exitDy=0;entryX=0.87;entryY=1;entryDx=0;entryDy=0;"><mxGeometry relative="1" as="geometry" /></mxCell></root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="SmartBook_–_Model_classes_(1/2):_accounts,_rooms,_bookings,_payments" name="SmartBook – Model classes (1/2): accounts, rooms, bookings, payments">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1384" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SmartBookM-1" value="SmartBook – Model classes (1/2): accounts, rooms, bookings, payments" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-2" value="M_Account" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="84" y="70" width="170" height="284" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-3" value="- account_id: String&lt;br&gt;- full_name: String&lt;br&gt;- email: String&lt;br&gt;- phone: String&lt;br&gt;- password_hash: String&lt;br&gt;- role: Role&lt;br&gt;- status: AccountStatus&lt;br&gt;- property_id: String [0..1]&lt;br&gt;- partner_id: String [0..1]&lt;br&gt;- save_guest_info: Boolean" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-2">
+          <mxGeometry x="0" y="30" width="170" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-4" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-2">
+          <mxGeometry x="0" y="218" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-5" value="+ findByEmail(email)&lt;br&gt;+ existsByEmail(email)&lt;br&gt;+ create(info, role)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-2">
+          <mxGeometry x="0" y="226" width="170" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-6" value="M_Property" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="354" y="70" width="198" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-7" value="- property_id: String&lt;br&gt;- name: String&lt;br&gt;- address: String&lt;br&gt;- area: String&lt;br&gt;- status: PropertyStatus&lt;br&gt;- double_booking_count: Integer" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-6">
+          <mxGeometry x="0" y="30" width="198" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-8" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-6">
+          <mxGeometry x="0" y="146" width="198" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-9" value="+ getById(propertyId)&lt;br&gt;+ update(data)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-6">
+          <mxGeometry x="0" y="154" width="198" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-10" value="M_RoomType" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="612" y="70" width="170" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-11" value="- room_type_id: String&lt;br&gt;- property_id: String&lt;br&gt;- name: String&lt;br&gt;- room_class: String&lt;br&gt;- capacity: Integer&lt;br&gt;- quantity: Integer&lt;br&gt;- base_price: Decimal&lt;br&gt;- seasonal_prices: List" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-10">
+          <mxGeometry x="0" y="30" width="170" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-12" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-10">
+          <mxGeometry x="0" y="182" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-13" value="+ save(changes)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-10">
+          <mxGeometry x="0" y="190" width="170" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-14" value="M_RoomInventory" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="394" width="259" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-15" value="- room_type_id: String&lt;br&gt;- date: Date&lt;br&gt;- total_qty: Integer&lt;br&gt;- reserved_qty: Integer&lt;br&gt;- blocked_qty: Integer&lt;br&gt;- allotment_qty: Integer" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-14">
+          <mxGeometry x="0" y="30" width="259" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-16" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-14">
+          <mxGeometry x="0" y="146" width="259" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-17" value="+ findAvailable(criteria)&lt;br&gt;+ suggestAlternatives(criteria)&lt;br&gt;+ suggestAlternatives(rooms, dates)&lt;br&gt;+ getBookedAndBlocked(dates)&lt;br&gt;+ findFreeRoom(roomType, dates)&lt;br&gt;+ getReservedCounts(roomTypes)&lt;br&gt;+ block(rooms, dates)&lt;br&gt;+ reserveAll(rooms, dates)&lt;br&gt;+ findComparable(area, dates, roomClass)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-14">
+          <mxGeometry x="0" y="154" width="259" height="166" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-18" value="M_Hold" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="339" y="394" width="227" height="374" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-19" value="- hold_id: String&lt;br&gt;- booking_id: String [0..1]&lt;br&gt;- room_type_id: String&lt;br&gt;- quantity: Integer&lt;br&gt;- check_in: Date&lt;br&gt;- check_out: Date&lt;br&gt;- expires_at: DateTime&lt;br&gt;- payment_session_open: Boolean&lt;br&gt;- status: HoldStatus" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-18">
+          <mxGeometry x="0" y="30" width="227" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-20" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-18">
+          <mxGeometry x="0" y="200" width="227" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-21" value="+ holdAll(roomNights, ttl)&lt;br&gt;+ checkActive(bookingId)&lt;br&gt;+ extendTo(expiry)&lt;br&gt;+ release(bookingId)&lt;br&gt;+ releaseAll(bookingId)&lt;br&gt;+ getActiveHolds(dates)&lt;br&gt;+ findBlockingHold(roomType, dates)&lt;br&gt;+ releaseIfNoSession(holdId)&lt;br&gt;+ findActive(rooms, dates)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-18">
+          <mxGeometry x="0" y="208" width="227" height="166" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-22" value="M_Waitlist" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="612" y="394" width="170" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-23" value="- waitlist_id: String&lt;br&gt;- room_type_id: String&lt;br&gt;- check_in: Date&lt;br&gt;- check_out: Date&lt;br&gt;- guest_name: String&lt;br&gt;- guest_phone: String&lt;br&gt;- position: Integer&lt;br&gt;- status: WaitlistStatus" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-22">
+          <mxGeometry x="0" y="30" width="170" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-24" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-22">
+          <mxGeometry x="0" y="182" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-25" value="+ add(guest)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-22">
+          <mxGeometry x="0" y="190" width="170" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-26" value="M_Booking" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="42" y="808" width="256" height="536" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-27" value="- booking_id: String&lt;br&gt;- customer_id: String [0..1]&lt;br&gt;- property_id: String [0..1]&lt;br&gt;- channel: Channel&lt;br&gt;- status: BookingStatus&lt;br&gt;- total_price: Decimal&lt;br&gt;- locked_price: Decimal&lt;br&gt;- expires_at: DateTime&lt;br&gt;- guest_info: Object&lt;br&gt;- created_at: DateTime" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-26">
+          <mxGeometry x="0" y="30" width="256" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-28" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-26">
+          <mxGeometry x="0" y="218" width="256" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-29" value="+ create(rooms, holdId, lockedPrice)&lt;br&gt;+ create(walkIn)&lt;br&gt;+ create(phoneBooking)&lt;br&gt;+ createTransferOnly(ride, priceSnapshot)&lt;br&gt;+ addItem(ride, priceSnapshot)&lt;br&gt;+ lockPrice()&lt;br&gt;+ lockAndGet(bookingId)&lt;br&gt;+ confirm()&lt;br&gt;+ markExpired()&lt;br&gt;+ markUnfulfillable()&lt;br&gt;+ getWithPolicy(bookingId)&lt;br&gt;+ cancelItemsAndReleaseRooms()&lt;br&gt;+ cancelRoomItems()&lt;br&gt;+ moveTo(newRoom)&lt;br&gt;+ findConfirmed(rooms, dates)&lt;br&gt;+ aggregateForProperty(period)&lt;br&gt;+ aggregatePlatform(period)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-26">
+          <mxGeometry x="0" y="226" width="256" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-30" value="M_BookingItem" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="359" y="808" width="187" height="284" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-31" value="- item_id: String&lt;br&gt;- booking_id: String&lt;br&gt;- item_type: ROOM | RIDE&lt;br&gt;- room_type_id: String [0..1]&lt;br&gt;- check_in: Date [0..1]&lt;br&gt;- check_out: Date [0..1]&lt;br&gt;- route_fare_id: String [0..1]&lt;br&gt;- pickup_time: DateTime [0..1]&lt;br&gt;- passengers: Integer&lt;br&gt;- luggage: Integer&lt;br&gt;- unit_price: Decimal&lt;br&gt;- status: ItemStatus" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-30">
+          <mxGeometry x="0" y="30" width="187" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-32" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-30">
+          <mxGeometry x="0" y="254" width="187" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-33" value="+ updateStatus(status)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-30">
+          <mxGeometry x="0" y="262" width="187" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-34" value="M_Payment" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="606" y="808" width="182" height="302" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-35" value="- payment_id: String&lt;br&gt;- booking_id: String&lt;br&gt;- provider_txn_id: String&lt;br&gt;- txn_ref: String&lt;br&gt;- amount: Decimal&lt;br&gt;- status: PaymentStatus&lt;br&gt;- reconciled: Boolean&lt;br&gt;- paid_at: DateTime" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-34">
+          <mxGeometry x="0" y="30" width="182" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-36" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-34">
+          <mxGeometry x="0" y="182" width="182" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-37" value="+ recordOnce(providerTxnId)&lt;br&gt;+ markSuccess()&lt;br&gt;+ markFailed()&lt;br&gt;+ getLocalRecords(cycle)&lt;br&gt;+ markReconciled()&lt;br&gt;+ flagDiscrepancy()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-34">
+          <mxGeometry x="0" y="190" width="182" height="112" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="SmartBook_–_Model_classes_(2/2):_refunds,_payouts,_transport,_incidents" name="SmartBook – Model classes (2/2): refunds, payouts, transport, incidents">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="984" pageHeight="1204" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SmartBookM-1" value="SmartBook – Model classes (2/2): refunds, payouts, transport, incidents" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-2" value="M_Refund" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="79" y="70" width="170" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-3" value="- refund_id: String&lt;br&gt;- payment_id: String&lt;br&gt;- amount: Decimal&lt;br&gt;- reason: String&lt;br&gt;- status: RefundStatus&lt;br&gt;- provider_ref: String&lt;br&gt;- created_at: DateTime" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-2">
+          <mxGeometry x="0" y="30" width="170" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-4" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-2">
+          <mxGeometry x="0" y="164" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-5" value="+ create(amount, status)&lt;br&gt;+ recordNotRequired()&lt;br&gt;+ updateStatus(result)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-2">
+          <mxGeometry x="0" y="172" width="170" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-6" value="M_Payout" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="353" y="70" width="240" height="338" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-7" value="- payout_id: String&lt;br&gt;- batch_id: String&lt;br&gt;- cycle: String&lt;br&gt;- payee_type: PROPERTY | PARTNER&lt;br&gt;- property_id: String [0..1]&lt;br&gt;- partner_id: String [0..1]&lt;br&gt;- gross_amount: Decimal&lt;br&gt;- commission: Decimal&lt;br&gt;- penalty: Decimal&lt;br&gt;- net_amount: Decimal&lt;br&gt;- status: PayoutStatus&lt;br&gt;- transfer_ref: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-6">
+          <mxGeometry x="0" y="30" width="240" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-8" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-6">
+          <mxGeometry x="0" y="254" width="240" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-9" value="+ createDraft(lines)&lt;br&gt;+ lockAndCheck(batchId)&lt;br&gt;+ markPaid(references)&lt;br&gt;+ flagForReview(changedLines)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-6">
+          <mxGeometry x="0" y="262" width="240" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-10" value="M_RouteFare" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="657" y="70" width="287" height="248" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-11" value="- route_fare_id: String&lt;br&gt;- partner_id: String&lt;br&gt;- origin: String&lt;br&gt;- destination: String&lt;br&gt;- vehicle_type: String&lt;br&gt;- capacity: Integer&lt;br&gt;- luggage_limit: Integer&lt;br&gt;- fixed_price: Decimal" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-10">
+          <mxGeometry x="0" y="30" width="287" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-12" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-10">
+          <mxGeometry x="0" y="182" width="287" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-13" value="+ findVehicleTypes(route, passengers, luggage)&lt;br&gt;+ findDuplicate(route, vehicleType)&lt;br&gt;+ save(route, vehicleType, price)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-10">
+          <mxGeometry x="0" y="190" width="287" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-14" value="M_Partner" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="430" width="248" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-15" value="- partner_id: String&lt;br&gt;- name: String&lt;br&gt;- licence_no: String&lt;br&gt;- contract_no: String&lt;br&gt;- sla_response_minutes: Integer&lt;br&gt;- status: PartnerStatus&lt;br&gt;- violation_count: Integer" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-14">
+          <mxGeometry x="0" y="30" width="248" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-16" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-14">
+          <mxGeometry x="0" y="164" width="248" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-17" value="+ save(status)&lt;br&gt;+ setInactive(reason)&lt;br&gt;+ findReplacement(sameOrHigherClass)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-14">
+          <mxGeometry x="0" y="172" width="248" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-18" value="M_Vehicle" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="388" y="430" width="170" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-19" value="- vehicle_id: String&lt;br&gt;- partner_id: String&lt;br&gt;- plate_number: String&lt;br&gt;- vehicle_type: String&lt;br&gt;- capacity: Integer" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-18">
+          <mxGeometry x="0" y="30" width="170" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-20" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-18">
+          <mxGeometry x="0" y="128" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-21" value="+ getById(vehicleId)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-18">
+          <mxGeometry x="0" y="136" width="170" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-22" value="M_Driver" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="716" y="430" width="170" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-23" value="- driver_id: String&lt;br&gt;- partner_id: String&lt;br&gt;- name: String&lt;br&gt;- phone: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-22">
+          <mxGeometry x="0" y="30" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-24" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-22">
+          <mxGeometry x="0" y="110" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-25" value="+ getById(driverId)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-22">
+          <mxGeometry x="0" y="118" width="170" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-26" value="M_Trip" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="67" y="700" width="194" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-27" value="- trip_id: String&lt;br&gt;- item_id: String&lt;br&gt;- partner_id: String&lt;br&gt;- vehicle_id: String [0..1]&lt;br&gt;- driver_id: String [0..1]&lt;br&gt;- pickup_time: DateTime&lt;br&gt;- landing_time: DateTime [0..1]&lt;br&gt;- response_deadline: DateTime&lt;br&gt;- status: TripStatus" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-26">
+          <mxGeometry x="0" y="30" width="194" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-28" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-26">
+          <mxGeometry x="0" y="200" width="194" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-29" value="+ create(responseDeadline)&lt;br&gt;+ markNoResponse()&lt;br&gt;+ markDeclined()&lt;br&gt;+ assign(vehicleId, driverId)&lt;br&gt;+ markUnassigned()&lt;br&gt;+ aggregateForPartner(period)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-26">
+          <mxGeometry x="0" y="208" width="194" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-30" value="M_Incident" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#E1D5E7;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="328" y="700" width="289" height="464" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-31" value="- incident_id: String&lt;br&gt;- kind: TRANSPORT | DOUBLE_BOOKED&lt;br&gt;- type: IncidentType&lt;br&gt;- booking_id: String [0..1]&lt;br&gt;- trip_id: String [0..1]&lt;br&gt;- reported_by: String&lt;br&gt;- status: IncidentStatus&lt;br&gt;- resolution: String&lt;br&gt;- penalty: Decimal&lt;br&gt;- cost_bearer: FUND | PROPERTY | PARTNER&lt;br&gt;- created_at: DateTime" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-30">
+          <mxGeometry x="0" y="30" width="289" height="206" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-32" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookM-30">
+          <mxGeometry x="0" y="236" width="289" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookM-33" value="+ create(type, ride, pickupAndLandingTimes)&lt;br&gt;+ create(bookingId, property)&lt;br&gt;+ load(incidentId)&lt;br&gt;+ close(noRefund, reason)&lt;br&gt;+ linkReplacement(fundPaysDifference)&lt;br&gt;+ markCompleted(noRefund)&lt;br&gt;+ recordResolution(penalty)&lt;br&gt;+ recordAndCount(property)&lt;br&gt;+ chargeGuaranteeFundAndWarn()&lt;br&gt;+ chargeProperty()&lt;br&gt;+ countComplaints(partner, period)&lt;br&gt;+ countIncidents(period)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookM-30">
+          <mxGeometry x="0" y="244" width="289" height="220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="SmartBook_–_View_Package_(V_)" name="SmartBook – View Package (V_)">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1041" pageHeight="1834" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SmartBookV-1" value="SmartBook – View Package (V_)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-2" value="V_AuthPage" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="44" y="70" width="304" height="248" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-3" value="- emailField&lt;br&gt;- passwordField&lt;br&gt;- nameField&lt;br&gt;- phoneField&lt;br&gt;- consentCheckbox&lt;br&gt;- errorMessage" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-2">
+          <mxGeometry x="0" y="30" width="304" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-4" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-2">
+          <mxGeometry x="0" y="146" width="304" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-5" value="+ login(email, password)&lt;br&gt;+ register(name, email, phone, password, consent)&lt;br&gt;+ showHome(role)&lt;br&gt;+ showLogin()&lt;br&gt;+ showError()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-2">
+          <mxGeometry x="0" y="154" width="304" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-6" value="V_SearchPage" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="429" y="70" width="256" height="284" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-7" value="- destinationField&lt;br&gt;- dateRange&lt;br&gt;- guestCount&lt;br&gt;- filters&lt;br&gt;- resultList&lt;br&gt;- holdCountdown" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-6">
+          <mxGeometry x="0" y="30" width="256" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-8" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-6">
+          <mxGeometry x="0" y="146" width="256" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-9" value="+ search(destination, dates, guests, filters)&lt;br&gt;+ selectRooms(accommodation, rooms)&lt;br&gt;+ showErrors()&lt;br&gt;+ showSuggestions()&lt;br&gt;+ showResults()&lt;br&gt;+ showCountdown()&lt;br&gt;+ showConflict()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-6">
+          <mxGeometry x="0" y="154" width="256" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-10" value="V_CheckoutPage" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="796" y="70" width="174" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-11" value="- bookingSummary&lt;br&gt;- guestInfoForm&lt;br&gt;- lockedPrice&lt;br&gt;- holdCountdown&lt;br&gt;- paymentStatus" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-10">
+          <mxGeometry x="0" y="30" width="174" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-12" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-10">
+          <mxGeometry x="0" y="128" width="174" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-13" value="+ pay(bookingId, guestInfo)&lt;br&gt;+ redirect(paymentUrl)&lt;br&gt;+ redirect(returnUrl, txnRef)&lt;br&gt;+ backToRoomSelection()&lt;br&gt;+ showResult(status)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-10">
+          <mxGeometry x="0" y="136" width="174" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-14" value="V_BookingHistoryPage" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="91" y="394" width="209" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-15" value="- bookingList&lt;br&gt;- selectedBooking&lt;br&gt;- refundAmount&lt;br&gt;- quoteId" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-14">
+          <mxGeometry x="0" y="30" width="209" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-16" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-14">
+          <mxGeometry x="0" y="110" width="209" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-17" value="+ cancel(bookingId)&lt;br&gt;+ showReason()&lt;br&gt;+ askConfirmation(refundAmount)&lt;br&gt;+ keepBooking()&lt;br&gt;+ confirmCancel()&lt;br&gt;+ showResult(refundStatus)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-14">
+          <mxGeometry x="0" y="118" width="209" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-18" value="V_TransportPage" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="392" y="394" width="331" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-19" value="- routeField&lt;br&gt;- pickupTimeField&lt;br&gt;- passengerCount&lt;br&gt;- luggageCount&lt;br&gt;- vehicleOptions" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-18">
+          <mxGeometry x="0" y="30" width="331" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-20" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-18">
+          <mxGeometry x="0" y="128" width="331" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-21" value="+ findTransfer(route, pickupTime, passengers, luggage)&lt;br&gt;+ showOptions()&lt;br&gt;+ askToChangeRequest()&lt;br&gt;+ selectVehicleType(type)&lt;br&gt;+ continueToPayment()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-18">
+          <mxGeometry x="0" y="136" width="331" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-22" value="V_CalendarPage" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="763" y="394" width="238" height="356" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-23" value="- calendarGrid&lt;br&gt;- walkInForm&lt;br&gt;- holdInfo&lt;br&gt;- waitlistPanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-22">
+          <mxGeometry x="0" y="30" width="238" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-24" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-22">
+          <mxGeometry x="0" y="110" width="238" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-25" value="+ openCalendar()&lt;br&gt;+ showCalendar()&lt;br&gt;+ enterWalkIn(dates, roomType, guest)&lt;br&gt;+ showNoRoom()&lt;br&gt;+ showAvailable()&lt;br&gt;+ confirmWalkIn(guest)&lt;br&gt;+ showConfirmation()&lt;br&gt;+ showHold()&lt;br&gt;+ releaseHoldAndBook(guest, reason)&lt;br&gt;+ offerWaitlist()&lt;br&gt;+ explainCannotRelease()&lt;br&gt;+ addToWaitlist(guest)&lt;br&gt;+ showWaitlisted()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-22">
+          <mxGeometry x="0" y="118" width="238" height="238" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-26" value="V_PropertyPage" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="790" width="312" height="284" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-27" value="- roomTypeTable&lt;br&gt;- priceCalendar&lt;br&gt;- blockDateForm&lt;br&gt;- phoneBookingForm" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-26">
+          <mxGeometry x="0" y="30" width="312" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-28" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-26">
+          <mxGeometry x="0" y="110" width="312" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-29" value="+ editRoomTypes(types, quantities, seasonalPrices)&lt;br&gt;+ showErrors()&lt;br&gt;+ showSaved()&lt;br&gt;+ blockDates(rooms, dates)&lt;br&gt;+ showConflicts()&lt;br&gt;+ showCalendar()&lt;br&gt;+ enterPhoneBooking(dates, rooms, guest)&lt;br&gt;+ showBooking()&lt;br&gt;+ showError()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-26">
+          <mxGeometry x="0" y="118" width="312" height="166" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-30" value="V_PartnerDashboard" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="473" y="790" width="170" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-31" value="- tripRequestList&lt;br&gt;- vehicleSelector&lt;br&gt;- driverSelector" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-30">
+          <mxGeometry x="0" y="30" width="170" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-32" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-30">
+          <mxGeometry x="0" y="92" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-33" value="+ newTripRequest(trip)&lt;br&gt;+ declineTrip(reason)&lt;br&gt;+ showDeclined()&lt;br&gt;+ assign(vehicle, driver)&lt;br&gt;+ chooseAnotherVehicle()&lt;br&gt;+ showAssigned()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-30">
+          <mxGeometry x="0" y="100" width="170" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-34" value="V_IncidentPage" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="770" y="790" width="226" height="392" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-35" value="- incidentForm&lt;br&gt;- evidencePanel&lt;br&gt;- replacementOptions&lt;br&gt;- decisionButtons" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-34">
+          <mxGeometry x="0" y="30" width="226" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-36" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-34">
+          <mxGeometry x="0" y="110" width="226" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-37" value="+ reportIncident(rideId, type)&lt;br&gt;+ reportUnavailableRoom(bookingId)&lt;br&gt;+ reportAtCheckIn(bookingId)&lt;br&gt;+ showSubmitted()&lt;br&gt;+ reviewIncident(incidentId)&lt;br&gt;+ showEvidence()&lt;br&gt;+ submitVerification(confirmed, type)&lt;br&gt;+ findReplacement(incidentId)&lt;br&gt;+ showOptions()&lt;br&gt;+ offerRoom(option)&lt;br&gt;+ showOffer(option)&lt;br&gt;+ respond(decision)&lt;br&gt;+ showReceived()&lt;br&gt;+ recordNoReplacement()&lt;br&gt;+ showResolution()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-34">
+          <mxGeometry x="0" y="118" width="226" height="274" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-38" value="V_PartnerAdminPage" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1222" width="272" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-39" value="- partnerForm&lt;br&gt;- routeForm&lt;br&gt;- partnerList" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-38">
+          <mxGeometry x="0" y="30" width="272" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-40" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-38">
+          <mxGeometry x="0" y="92" width="272" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-41" value="+ savePartner(account, licence, contract, sla)&lt;br&gt;+ showErrors()&lt;br&gt;+ showRouteForm()&lt;br&gt;+ saveRoute(route, vehicleType, fixedPrice)&lt;br&gt;+ showRoutes()&lt;br&gt;+ deactivatePartner(partnerId, reason)&lt;br&gt;+ showDeactivated()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-38">
+          <mxGeometry x="0" y="100" width="272" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-42" value="V_ReportsPage" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="473" y="1222" width="170" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-43" value="- periodSelector&lt;br&gt;- reportTable&lt;br&gt;- chartPanel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-42">
+          <mxGeometry x="0" y="30" width="170" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-44" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-42">
+          <mxGeometry x="0" y="92" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-45" value="+ openReports(period)&lt;br&gt;+ showReport()&lt;br&gt;+ showEmptyReport()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-42">
+          <mxGeometry x="0" y="100" width="170" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-46" value="V_PayoutPage" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="797" y="1222" width="170" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-47" value="- cycleSelector&lt;br&gt;- discrepancyList&lt;br&gt;- draftPayoutTable" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-46">
+          <mxGeometry x="0" y="30" width="170" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-48" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-46">
+          <mxGeometry x="0" y="92" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-49" value="+ startReconciliation(cycle)&lt;br&gt;+ showForReview()&lt;br&gt;+ approve(batchId)&lt;br&gt;+ leaveForReview()&lt;br&gt;+ showResult()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-46">
+          <mxGeometry x="0" y="100" width="170" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-50" value="V_NotificationService" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#FFE6CC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="87" y="1492" width="218" height="302" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-51" value="- smtpConfig&lt;br&gt;- smsGateway&lt;br&gt;- templates" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-50">
+          <mxGeometry x="0" y="30" width="218" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-52" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookV-50">
+          <mxGeometry x="0" y="92" width="218" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookV-53" value="+ sendConfirmation()&lt;br&gt;+ sendNotice(content)&lt;br&gt;+ sendDriverDetails(trip)&lt;br&gt;+ notifyPartner(rides)&lt;br&gt;+ notifyExpired()&lt;br&gt;+ notifyUnfulfillable(refundStatus)&lt;br&gt;+ notifyCustomer(content)&lt;br&gt;+ explainToCustomer(reason)&lt;br&gt;+ notifyCustomerAndPartner(result)&lt;br&gt;+ notifyPropertyAndAdmin(result)&lt;br&gt;+ notifyPropertiesAndPartners()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookV-50">
+          <mxGeometry x="0" y="100" width="218" height="202" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="SmartBook_–_Controller_Package_(C_)" name="SmartBook – Controller Package (C_)">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="990" pageHeight="1078" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SmartBookC-1" value="SmartBook – Controller Package (C_)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-2" value="C_AuthController" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#DAE8FC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="62" y="70" width="216" height="176" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-3" value="- tokenSecret&lt;br&gt;- passwordPolicy" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-2">
+          <mxGeometry x="0" y="30" width="216" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-4" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookC-2">
+          <mxGeometry x="0" y="74" width="216" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-5" value="+ login(email, password)&lt;br&gt;+ register(info)&lt;br&gt;+ verifyPassword(password)&lt;br&gt;+ issueToken(role)&lt;br&gt;+ checkPasswordPolicy(password)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-2">
+          <mxGeometry x="0" y="82" width="216" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-6" value="C_SearchController" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#DAE8FC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="416" y="70" width="170" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-7" value="- searchRules" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-6">
+          <mxGeometry x="0" y="30" width="170" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-8" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookC-6">
+          <mxGeometry x="0" y="56" width="170" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-9" value="+ search(criteria)&lt;br&gt;+ validate(criteria)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-6">
+          <mxGeometry x="0" y="64" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-10" value="C_BookingController" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#DAE8FC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="703" y="70" width="248" height="482" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-11" value="- holdTtl&lt;br&gt;- cancellationPolicy" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-10">
+          <mxGeometry x="0" y="30" width="248" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-12" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookC-10">
+          <mxGeometry x="0" y="74" width="248" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-13" value="+ holdRooms(rooms, dates, guests)&lt;br&gt;+ confirmBooking(bookingId)&lt;br&gt;+ createTripRequests()&lt;br&gt;+ getCancellationQuote(bookingId)&lt;br&gt;+ calculateRefund(policy)&lt;br&gt;+ cancel(bookingId, quoteId)&lt;br&gt;+ addRideItem(bookingId, ride)&lt;br&gt;+ getCalendar(propertyId, dates)&lt;br&gt;+ checkWalkIn(request)&lt;br&gt;+ bookWalkIn(room, guest)&lt;br&gt;+ overrideHold(holdId, guest)&lt;br&gt;+ addToWaitlist(roomType, dates, guest)&lt;br&gt;+ onHoldExpired(bookingId)&lt;br&gt;+ ignore()&lt;br&gt;+ reconfirm(bookingId, lockedPrice)&lt;br&gt;+ updateRoomTypes(changes)&lt;br&gt;+ validate(changes)&lt;br&gt;+ changeAvailability(rooms, dates)&lt;br&gt;+ createPhoneBooking(request)&lt;br&gt;+ submitIncident(bookingId)&lt;br&gt;+ findReplacement(bookingId)&lt;br&gt;+ submitDecision(decision)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-10">
+          <mxGeometry x="0" y="82" width="248" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-14" value="C_PaymentController" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#DAE8FC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="57" y="592" width="224" height="302" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-15" value="- vnpayConfig&lt;br&gt;- commissionRates" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-14">
+          <mxGeometry x="0" y="30" width="224" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-16" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookC-14">
+          <mxGeometry x="0" y="74" width="224" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-17" value="+ startPayment(bookingId)&lt;br&gt;+ ipnCallback(result, signature)&lt;br&gt;+ verifySignatureAndAmount()&lt;br&gt;+ getStatus(bookingId)&lt;br&gt;+ requestRefund(bookingId, amount)&lt;br&gt;+ refund(target, rate, compensation)&lt;br&gt;+ reconcile(cycle)&lt;br&gt;+ match(reference, amount, status)&lt;br&gt;+ calculatePayouts()&lt;br&gt;+ approve(batchId)&lt;br&gt;+ reuseStoredResult()&lt;br&gt;+ payBySimulatedTransfer()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-14">
+          <mxGeometry x="0" y="82" width="224" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-18" value="C_TransportController" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#DAE8FC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="338" y="592" width="324" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-19" value="- pricingRules" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-18">
+          <mxGeometry x="0" y="30" width="324" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-20" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookC-18">
+          <mxGeometry x="0" y="56" width="324" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-21" value="+ getOptions(route, pickupTime, passengers, luggage)&lt;br&gt;+ addTransfer(bookingId, type, pickupTime)&lt;br&gt;+ savePartner(data)&lt;br&gt;+ checkLicenceAndContract()&lt;br&gt;+ saveRoute(route, vehicleType, price)&lt;br&gt;+ validate(capacity, price)&lt;br&gt;+ deactivate(partnerId, reason)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-18">
+          <mxGeometry x="0" y="64" width="324" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-22" value="C_DispatchController" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#DAE8FC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="719" y="592" width="216" height="248" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-23" value="- slaConfig&lt;br&gt;- guaranteePolicy" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-22">
+          <mxGeometry x="0" y="30" width="216" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-24" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookC-22">
+          <mxGeometry x="0" y="74" width="216" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-25" value="+ createTripRequests(booking)&lt;br&gt;+ onDeadline(tripId)&lt;br&gt;+ startGuarantee()&lt;br&gt;+ decline(tripId, reason)&lt;br&gt;+ assign(tripId, vehicleId, driverId)&lt;br&gt;+ submitReport(report)&lt;br&gt;+ onNoResponse(tripId)&lt;br&gt;+ getIncident(incidentId)&lt;br&gt;+ verify(incidentId, confirmed, type)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-22">
+          <mxGeometry x="0" y="82" width="216" height="166" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-26" value="C_ReportController" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#DAE8FC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="934" width="258" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-27" value="- reportDefinitions" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-26">
+          <mxGeometry x="0" y="30" width="258" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-28" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookC-26">
+          <mxGeometry x="0" y="56" width="258" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-29" value="+ getReport(period)&lt;br&gt;+ resolveScope(role, propertyOrCompany)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-26">
+          <mxGeometry x="0" y="64" width="258" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-30" value="C_HoldTimer" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#DAE8FC;swimlaneFillColor=#ffffff;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="399" y="934" width="202" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-31" value="- scheduledJobs" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-30">
+          <mxGeometry x="0" y="30" width="202" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-32" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="SmartBookC-30">
+          <mxGeometry x="0" y="56" width="202" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="SmartBookC-33" value="+ schedule(bookingId, expiresAt)&lt;br&gt;+ cancel(bookingId)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=nowrap;html=1;fontFamily=Arial;fontSize=13;" vertex="1" parent="SmartBookC-30">
+          <mxGeometry x="0" y="64" width="202" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
